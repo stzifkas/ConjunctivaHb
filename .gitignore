@@ -22,7 +22,8 @@ ENV/
 *.pt
 *.pth
 *.ckpt
-models/
+# Don't ignore anemia/models/ directory (contains code)
+!anemia/models/
 
 # Dataset cache
 .cache/
