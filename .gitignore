@@ -1,0 +1,69 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+
+# Model files (too large for git)
+*.pkl
+*.h5
+*.pt
+*.pth
+*.ckpt
+models/
+
+# Dataset cache
+.cache/
+*.cache
+
+# Test images and outputs
+*.png
+*.jpg
+*.jpeg
+!anemia/**/*.png  # Keep any images in anemia package if needed
+test_results_*.png
+preprocessed*.png
+preprossesed*.png
+example_*.png
+sam_*.png
+segmented*.png
+Screenshot*.png
+
+# Old scripts (now in scripts/)
+train.py
+train_segmented.py
+evaluate.py
+inference.py
+inference_with_preprocess.py
+preprocess.py
+main.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Kaggle credentials (should not be committed)
+.kaggle/kaggle.json
