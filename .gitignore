@@ -42,14 +42,14 @@ sam_*.png
 segmented*.png
 Screenshot*.png
 
-# Old scripts (now in scripts/)
-train.py
-train_segmented.py
-evaluate.py
-inference.py
-inference_with_preprocess.py
-preprocess.py
-main.py
+# Old scripts in root directory (now in scripts/)
+/train.py
+/train_segmented.py
+/evaluate.py
+/inference.py
+/inference_with_preprocess.py
+/preprocess.py
+/main.py
 
 # IDE
 .vscode/
